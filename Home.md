@@ -1,2 +1,3 @@
-# Project Title
-## CelebWatch
+# Project Wiki
+## Project Name
+Celeb Watch
